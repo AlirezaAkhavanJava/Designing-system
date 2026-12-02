@@ -1,12 +1,13 @@
 package com.alireza.designsystem;
 
-import com.alireza.designsystem.containerStarters.AnnotationContainerStarter;
+import com.alireza.designsystem.containerStarters.GenericApplicationContainer;
 
 public class DesignSystemApplication {
 
     static void main(String[] args) {
 
-        AnnotationContainerStarter.startContainer();
+        GenericApplicationContainer.startContainer();
+
 
 
     }
