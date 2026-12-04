@@ -1,14 +1,12 @@
 package com.alireza.designsystem;
 
-import com.alireza.designsystem.containerStarters.GenericApplicationContainer;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
 
+@SpringBootApplication
 public class DesignSystemApplication {
 
     static void main(String[] args) {
-
-        GenericApplicationContainer.startContainer();
-
-
-
+        SpringApplication.run(DesignSystemApplication.class, args);
     }
 }
